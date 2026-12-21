@@ -100,7 +100,7 @@ pluralizelisttitles = false
 
 [[menu.main]]
     name       = "Jahresprogramm"
-    url        = "/pdf/jahresprogramm.pdf/"
+    url        = "https://mein.fairgate.ch/tcsw/events1"
     weight     = 1
     parent     = "menu.events"
 
